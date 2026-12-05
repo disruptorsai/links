@@ -12,8 +12,9 @@
   <meta property="og:description" content="Disruptors Media — links, resources, and what I'm working on." />
   <meta name="twitter:card" content="summary" />
 
-  <link rel="icon" type="image/png" href="favicon.png" />
-  <link rel="apple-touch-icon" href="favicon.png" />
+  <link rel="preload" as="image" href="kyle.webp" type="image/webp" fetchpriority="high" />
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 
   <style>
     :root {
@@ -120,6 +121,8 @@
       background: linear-gradient(160deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0) 42%);
       mix-blend-mode: screen;
     }
+
+    .avatar picture { display: contents; }
 
     .avatar img {
       position: relative;
@@ -494,7 +497,10 @@
   <main>
     <header>
       <div class="avatar">
-        <img src="kyle.png" alt="Kyle Painter" width="106" height="106" />
+        <picture>
+          <source srcset="kyle.webp" type="image/webp" />
+          <img src="kyle.jpg" alt="Kyle Painter" width="106" height="106" fetchpriority="high" decoding="async" />
+        </picture>
       </div>
       <h1>Kyle Painter</h1>
       <p class="tagline">CEO, Disruptors Media</p>
@@ -512,7 +518,7 @@
          href="https://disruptorsmedia.com?utm_source=linkinbio&utm_medium=social&utm_campaign=link_in_bio&utm_content=website"
          rel="noopener">
         <span class="icon" aria-hidden="true">
-          <img src="logo.png" alt="" />
+          <img src="logo.webp" alt="" width="64" height="64" />
         </span>
         <span class="text">
           <span class="title">Disruptors Media Website</span>
